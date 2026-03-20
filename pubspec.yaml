@@ -1,0 +1,87 @@
+name: abufarm_official
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_riverpod: ^2.6.1
+  
+  # Database
+  drift: ^2.20.3
+  sqlite3_flutter_libs: ^0.5.24
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  shared_preferences: ^2.3.3
+  
+  # UI
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  flutter_svg: ^2.0.10
+  carousel_slider: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.1
+  
+  # Code Generation
+  build_runner: ^2.4.13
+  drift_dev: ^2.20.3
+
+
+flutter:
+
+  uses-material-design: true
+
+  # Imágenes y assets
+  assets:
+    - assets/images/
+    - assets/images/logos/
+    - assets/images/icons/
+    - assets/images/illustrations/
+    - assets/images/backgrounds/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web:
+    generate: true
+    image_path: assets/images/logos/abulogo.png
+    background_color: "#FFFFFF"
+    theme_color: "#FFFFFF"
+  windows:
+    generate: true
+    image_path: assets/images/logos/abulogo.png
+  macos:
+    generate: true
+    image_path: assets/images/logos/abulogo.png
+  image_path: assets/images/logos/abulogo.png
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: assets/images/logos/abulogo.png
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/logos/abulogo.png
+  android: true
+  ios: true
+  web: true
+  fullscreen: true
+  android_12:
+    image: assets/images/logos/abulogo.png
+    color: "#FFFFFF"
+
+
